@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LuxeCars - Supercar Collection</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.css">
+    
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/Swiper/11.0.5/swiper-bundle.min.css">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="header">
+        <nav class="navbar">
+            <a href="#home" class="logo">LUXECARS</a>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#collections">Collections</a></li>
+                <li><a href="#gallery">Gallery</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <div class="hamburger">
+                <i class="fas fa-bars"></i>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+
+        <section id="home" class="hero">
+            <video class="hero-video" autoplay muted loop playsinline>
+                <source src="https://videos.pexels.com/video-files/4673621/4673621-hd_1920_1080_25fps.mp4" type="video/mp4">
+                Your browser does not support the video tag.
+            </video>
+            <div class="hero-overlay"></div>
+            <canvas id="hero-particles" class="hero-particles"></canvas> <div class="floating-element element-1" data-parallax-speed="0.8"></div>
+            <div class="floating-element element-2" data-parallax-speed="0.5"></div>
+            <div class="floating-element element-3" data-parallax-speed="1.2"></div>
+            
+            <div class="hero-content">
+                <h1 class="hero-title">
+                    <span class="word">Explore</span>
+                    <span class="word">The World</span>
+                    <span class="word of-supercars">of Supercars</span>
+                </h1>
+                <a href="#collections" class="btn btn-primary hero-btn-glow">View Collection</a>
+            </div>
+        </section>
+
+        <section id="collections" class="collections">
+            <h2 class="section-title" data-aos="fade-up">Our Collection</h2>
+            <div class="collection-grid">
+                
+                <div class="car-card" data-aos="fade-up" data-aos-delay="100">
+                    <div class="card-image">
+                        <img src="https://images.pexels.com/photos/3764984/pexels-photo-3764984.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1" alt="Red Ferrari">
+                    </div>
+                    <div class="card-content">
+                        <h3>Ferrari 488 Pista</h3>
+                        <p>A masterpiece of engineering, blending raw power with iconic Italian design.</p>
+                        <a href="#" class="btn btn-secondary">View Details</a>
+                    </div>
+                </div>
+                
+                <div class="car-card" data-aos="fade-up" data-aos-delay="200">
+                    <div class="card-image">
+                        <img src="https://images.pexels.com/photos/627678/pexels-photo-627678.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1" alt="Lamborghini Aventador">
+                    </div>
+                    <div class="card-content">
+                        <h3>Lamborghini Aventador</h3>
+                        <p>Experience the aggressive design and thunderous V12 engine of a legend.</p>
+                        <a href="#" class="btn btn-secondary">View Details</a>
+                    </div>
+                </div>
+
+                <div class="car-card" data-aos="fade-up" data-aos-delay="300">
+                    <div class="card-image">
+                        <img src="https://images.pexels.com/photos/170811/pexels-photo-170811.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1" alt="Blue BMW M-Series">
+                    </div>
+                    <div class="card-content">
+                        <h3>BMW M4 Competition</h3>
+                        <p>Precision performance and everyday luxury, engineered for the driving enthusiast.</p>
+                        <a href="#" class="btn btn-secondary">View Details</a>
+                    </div>
+                </div>
+                
+                <div class="car-card" data-aos="fade-up" data-aos-delay="400">
+                    <div class="card-image">
+                        <img src="https://images.pexels.com/photos/120049/pexels-photo-120049.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1" alt="Mercedes-Benz">
+                    </div>
+                    <div class="card-content">
+                        <h3>Mercedes-Benz G-Wagon</h3>
+                        <p>Unmistakable style meets off-road capability in this iconic luxury SUV.</p>
+                        <a href="#" class="btn btn-secondary">View Details</a>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <section id="gallery" class="gallery">
+            <h2 class="section-title" data-aos="fade-up">Featured Gallery</h2>
+            
+            <div class="swiper featured-slider" data-aos="fade-up" data-aos-delay="100">
+                <div class="swiper-wrapper">
+                    <div class="swiper-slide">
+                        <img src="https://images.pexels.com/photos/337909/pexels-photo-337909.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1" alt="Featured Car 1" />
+                    </div>
+                    <div class="swiper-slide">
+                        <img src="https://images.pexels.com/photos/707046/pexels-photo-707046.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1" alt="Featured Car 2" />
+                    </div>
+                    <div class="swiper-slide">
+                        <img src="https://images.pexels.com/photos/116675/pexels-photo-116675.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1" alt="Featured Car 3" />
+                    </div>
+                    <div class="swiper-slide">
+                        <img src="https://images.pexels.com/photos/3802510/pexels-photo-3802510.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1" alt="Featured Car 4" />
+                    </div>
+                </div>
+                <div class="swiper-pagination"></div>
+                <div class="swiper-button-prev"></div>
+                <div class="swiper-button-next"></div>
+            </div>
+        </section>
+
+        <section id="contact" class="contact">
+            <h2 class="section-title" data-aos="fade-up">Get In Touch</h2>
+            <form class="contact-form" data-aos="fade-up" data-aos-delay="100">
+                <input type="text" placeholder="Your Name" required>
+                <input type="email" placeholder="Your Email" required>
+                <textarea rows="5" placeholder="Your Message" required></textarea>
+                <button type="submit" class="btn btn-primary">Send Message</button>
+            </form>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="social-icons">
+            <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+            <a href="#" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+            <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+            <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+        </div>
+        <p>&copy; 2025 LuxeCars. All Rights Reserved.</p>
+    </footer>
+
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js"></script>
+    
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Swiper/11.0.5/swiper-bundle.min.js"></script>
+
+    <script src="script.js"></script>
+</body>
+</html>
